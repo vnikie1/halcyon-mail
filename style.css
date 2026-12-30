@@ -240,3 +240,6 @@ footer a {
   margin: 0;
   font-size: 0.95rem;
 }
+
+/* Long folder names in the privacy tables may break anywhere. */
+td code { overflow-wrap: anywhere; }
